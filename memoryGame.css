@@ -1,0 +1,12 @@
+div
+{  
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+  /* background:linear-gradient(to right,rgb(82, 151, 248),rgb(101, 213, 250),rgb(91, 225, 251)) ; */
+}
+.m{
+    border-color: rgb(62, 223, 84);
+
+}
